@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>파랑고래 바다놀이 — 초등 저학년 환경 놀이 웹사이트</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 떠다니는 바닷속 공기방울 배경 장식 -->
+  <div class="ocean-bubbles" aria-hidden="true">
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+    <span class="bubble b4"></span>
+    <span class="bubble b5"></span>
+    <span class="bubble b6"></span>
+  </div>
+
+  <!-- 상단 내비게이션 헤더 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="파랑고래 바다놀이 처음으로">
+        <span class="brand-badge" aria-hidden="true">🐋</span>
+        <div class="brand-text">
+          <span class="brand-title">파랑고래 바다놀이</span>
+          <span class="brand-sub">2026 환경연구회 · 어린이 바다 교실</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#storybook" class="nav-pill nav-story" data-target="storybook">
+          <span class="pill-icon" aria-hidden="true">📖</span>
+          <span>동화보기</span>
+        </a>
+        <a href="#game" class="nav-pill nav-game" data-target="game">
+          <span class="pill-icon" aria-hidden="true">🎮</span>
+          <span>게임하기</span>
+        </a>
+        <a href="#video" class="nav-pill nav-video" data-target="video">
+          <span class="pill-icon" aria-hidden="true">🎬</span>
+          <span>미세플라스틱 영상보기</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- 히어로 랜딩 섹션: 그림1.png 중심 -->
+    <section class="hero-section">
+      <div class="sunbeams" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <!-- 왼쪽: 그림1.png 메인 일러스트 카드 -->
+        <div class="hero-art-wrap">
+          <div class="hero-frame">
+            <img
+              src="그림1.png"
+              alt="바닷속에서 아기 고래와 소년 다이버, 할머니 바다거북이 함께 있는 동화 일러스트"
+              class="hero-image"
+            />
+            <div class="hero-sticker" aria-hidden="true">
+              <span>안녕! 난 아기 고래 파랑이야!</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 오른쪽: 인사말 & 3대 메뉴 바로가기 카드 -->
+        <div class="hero-content">
+          <div class="kicker-chip">🌊 초등 1~3학년 환경 놀이</div>
+          <h1 class="hero-title">
+            바다 친구들과 함께 떠나는<br />
+            <span class="highlight-gold">반짝반짝 바다 여행!</span>
+          </h1>
+          <p class="hero-desc">
+            아기 고래 파랑이, 꼬마 다이버, 거북이 할머니가 들려주는 바닷속 이야기!
+            재미있는 동화를 읽고, 바다 청소 게임도 하고, 미세플라스틱 영상도 함께 보아요.
+          </p>
+
+          <!-- 3개 메뉴 큰 터치 카드 -->
+          <div class="menu-cards" role="region" aria-label="놀이 메뉴 선택">
+            <a href="#storybook" class="menu-card card-story">
+              <div class="card-icon-wrap" aria-hidden="true">📖</div>
+              <div class="card-body">
+                <h2>동화보기</h2>
+                <p>파랑이에게 무슨 일이 생겼을까요?</p>
+              </div>
+              <span class="card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="#game" class="menu-card card-game">
+              <div class="card-icon-wrap" aria-hidden="true">🎮</div>
+              <div class="card-body">
+                <h2>게임하기</h2>
+                <p>바닷속 플라스틱 쓰레기를 쏙쏙 건져요!</p>
+              </div>
+              <span class="card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="#video" class="menu-card card-video">
+              <div class="card-icon-wrap" aria-hidden="true">🎬</div>
+              <div class="card-body">
+                <h2>미세플라스틱 영상보기</h2>
+                <p>작아진 플라스틱이 몸속에 퍼지는 모습을 봐요.</p>
+              </div>
+              <span class="card-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. 동화보기 섹션 -->
+    <section id="storybook" class="activity-section section-story">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag tag-story">📖 이야기 숲</span>
+          <h2>동화보기: 파랑이와 투명한 해파리</h2>
+          <p>버튼을 눌러 다음 장면을 보고, 스피커 버튼으로 이야기도 들어 보세요!</p>
+        </div>
+
+        <div class="storybook-box">
+          <div class="story-stage">
+            <div class="story-image-panel">
+              <img id="storyImg" src="그림1.png" alt="동화 장면 이미지" />
+              <div id="storyPageBadge" class="page-badge">1 / 3 장면</div>
+            </div>
+
+            <div class="story-text-panel">
+              <h3 id="storyTitle">1장. 반짝이는 바닷속 친구들</h3>
+              <p id="storyBody" class="story-body">
+                햇살이 반짝이는 파란 바다에 아기 고래 파랑이와 꼬마 다이버, 거북이 할머니가 살았어요.
+                어느 날 다이버가 물속에서 하늘하늘 춤추는 하얀 무언가를 발견했어요.
+                파랑이는 맛있는 해파리인 줄 알고 입을 크게 벌렸답니다!
+              </p>
+
+              <div class="story-tip" id="storyTip">
+                💡 생각해보기: 다이버 손에 들린 것은 정말 해파리일까요?
+              </div>
+
+              <div class="story-controls">
+                <button type="button" id="storyPrevBtn" class="btn-wood btn-secondary" disabled>
+                  ◀ 이전 장면
+                </button>
+                <button type="button" id="storySpeakBtn" class="btn-wood btn-accent">
+                  🔊 읽어주기
+                </button>
+                <button type="button" id="storyNextBtn" class="btn-wood btn-primary">
+                  다음 장면 ▶
+                </button>
+              </div>
+
+              <div class="story-dots" id="storyDots" aria-label="동화 페이지 선택"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 게임하기 섹션 -->
+    <section id="game" class="activity-section section-game">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag tag-game">🎮 바다 지킴이 놀이</span>
+          <h2>게임하기: 바다 쓰레기 쏙쏙 건지기!</h2>
+          <p>떠다니는 <strong>비닐·플라스틱(🥤🛍️🧴)</strong>만 콕 눌러 치워주세요! 바다 친구(🐠🪼🐚)는 건드리면 안 돼요.</p>
+        </div>
+
+        <div class="game-box">
+          <div class="game-hud">
+            <div class="hud-stat">
+              <span class="hud-label">건진 쓰레기</span>
+              <strong id="gameScore" class="hud-value">0점</strong>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-label">남은 시간</span>
+              <strong id="gameTimer" class="hud-value">30초</strong>
+            </div>
+            <div id="gameFeedback" class="hud-feedback">시작 버튼을 눌러 파랑이를 도와주세요!</div>
+            <button type="button" id="gameStartBtn" class="btn-wood btn-gold">
+              ▶ 게임 시작!
+            </button>
+          </div>
+
+          <div class="game-arena" id="gameArena" aria-label="바다 쓰레기 건지기 게임 화면">
+            <div class="arena-overlay" id="gameOverlay">
+              <div class="overlay-card">
+                <div class="overlay-emoji" id="overlayEmoji">🐋✨</div>
+                <h3 id="overlayTitle">파랑이의 바다를 지켜주세요!</h3>
+                <p id="overlayDesc">
+                  30초 동안 바닷속 플라스틱 쓰레기(🥤 🛍️ 🧴)를 클릭해서 치워요.<br />
+                  물고기·해파리·조개 친구들은 피해 주세요!
+                </p>
+                <button type="button" id="overlayPlayBtn" class="btn-wood btn-gold">
+                  놀러 가기!
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 미세플라스틱 영상보기 섹션 -->
+    <section id="video" class="activity-section section-video">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag tag-video">🎬 바닷속 비밀 극장</span>
+          <h2>미세플라스틱 영상보기</h2>
+          <p>고래 배 속에 들어간 플라스틱이 아주 작게 부서지면 어떻게 될까요? 영상으로 확인해 보아요.</p>
+        </div>
+
+        <div class="video-layout">
+          <div class="video-player-card">
+            <video
+              id="microplasticVideo"
+              controls
+              playsinline
+              preload="metadata"
+              poster="그림2.png"
+              class="theater-video"
+            >
+              <source src="고래_미세플라스틱_확산.mp4" type="video/mp4" />
+              브라우저가 동영상을 지원하지 않습니다.
+            </video>
+          </div>
+
+          <aside class="video-guide-card">
+            <h3>🌱 우리가 지킬 수 있는 3가지 약속</h3>
+            <ul class="promise-list">
+              <li>
+                <span class="promise-icon" aria-hidden="true">🛍️</span>
+                <div>
+                  <strong>비닐봉지 대신 장바구니!</strong>
+                  <p>바다로 날아간 비닐봉지는 고래가 해파리로 착각할 수 있어요.</p>
+                </div>
+              </li>
+              <li>
+                <span class="promise-icon" aria-hidden="true">🥤</span>
+                <div>
+                  <strong>일회용 컵 대신 내 물병!</strong>
+                  <p>플라스틱은 사라지지 않고 아주 작은 미세플라스틱이 된대요.</p>
+                </div>
+              </li>
+              <li>
+                <span class="promise-icon" aria-hidden="true">♻️</span>
+                <div>
+                  <strong>다 쓴 플라스틱은 깨끗이 분리배출!</strong>
+                  <p>물로 헹궈서 모으면 다시 멋진 물건으로 태어날 수 있어요.</p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>🐋 <strong>2026 환경연구회</strong> · 초등 저학년 해양 환경 교육 놀이 사이트</p>
+      <a href="#home" class="back-top">맨 위로 올라가기 ↑</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
